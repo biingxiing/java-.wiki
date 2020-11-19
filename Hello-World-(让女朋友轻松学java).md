@@ -2,9 +2,11 @@
 
 学习一门语言，首先就要先Hello World一下
 
-`public class HelloWorld {
+`
+public class HelloWorld {
 
     public static void main(String[] args) {
         System.out.println("Hello World");
     }
-}`
+}
+`
